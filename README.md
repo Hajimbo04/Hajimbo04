@@ -1,16 +1,17 @@
-## Hi, I'm Hazim! 👋
+## Hey, I'm Hazim 👋
 
-**Interactive Systems Developer**
+**Game Designer & Developer | QA Tester | Web Dev**
 
-I build games, interactive web experiences, and player-focused systems using gameplay programming, web technologies, and analytics.
+I design games, build interactive websites, and test my own projects to find bugs and make them better.
 
-## Currently Focused On
-- Game jams & experimental projects
-- Web-based interactive experiences
-- Gameplay systems & telemetry
+## What I'm Up To
+- Designing games
+- Testing games, finding bugs, and trying to break things
+- Joining game jams and finishing small projects
+- Building interactive websites and tracking how players play
 
-## 2026 Goals
-- [ ] Publish 6 polished projects
-- [ ] Build reusable game/web systems
-- [ ] Create analytics-driven case studies
-- [ ] Reduce project backlog
+## 2026 Checklist
+- [ ] Publish 6 finished projects
+- [ ] Build useful tools and systems for future projects
+- [ ] Write simple reports about my game design, testing, and player data
+- [ ] Finish the old projects on my list
